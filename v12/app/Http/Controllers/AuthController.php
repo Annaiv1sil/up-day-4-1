@@ -48,7 +48,7 @@ class AuthController extends Controller
             'password' => ['required', 'string'],
         ]);
 
-        if ($request->login === 'Admin26' && $request->password === 'Demo20') {
+        if ($request->login === 'Admin26' && $request->password === 'Demo20.') {
             session(['is_admin' => true]);
             return redirect()->route('admin.index');
         }
